@@ -430,4 +430,4 @@ except as permitted by applicable law.
 
 ### Data Availability
 
-The raw and processed datasets are not included in this repository. The original data can be obtained from NOAA, FRED, and ERCOT, subject to their respective terms of use. No ownership of third-party data is claimed by the author.
+Raw and processed datasets are not included in this repository due to potential copyright and redistribution restrictions. The original data are publicly available from NOAA, FRED, and ERCOT, subject to their respective terms of use. No ownership of third-party data is claimed by the author.
